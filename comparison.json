@@ -1,0 +1,45 @@
+{
+  "verified_both": true,
+  "matched_routes": 220,
+  "original_matched": {
+    "ds": 97.81469753181817,
+    "successes": 206,
+    "collisions": 7
+  },
+  "repeat_matched": {
+    "ds": 97.88256135454546,
+    "successes": 207,
+    "collisions": 9
+  },
+  "success_only_in_repeat": [
+    "2084",
+    "2127",
+    "2283",
+    "3380",
+    "3717",
+    "4468",
+    "24252",
+    "27018",
+    "27529"
+  ],
+  "success_only_in_original": [
+    "2201",
+    "2204",
+    "2903",
+    "11715",
+    "24092",
+    "24757",
+    "26401",
+    "28099"
+  ],
+  "unsuccessful_both": [
+    "2115",
+    "2790",
+    "3666",
+    "23670",
+    "23918"
+  ],
+  "mean_ds": 97.8486294431818,
+  "success_rate": 0.9386363636363636,
+  "both_exceed_97_07": true
+}

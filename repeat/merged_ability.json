@@ -1,0 +1,9 @@
+{
+    "Overtaking": 0.9777777777777777,
+    "Merging": 0.875,
+    "Emergency_Brake": 0.9833333333333333,
+    "Give_Way": 0.9,
+    "Traffic_Signs": 0.9578947368421052,
+    "mean": 0.9388011695906433,
+    "crashed": []
+}

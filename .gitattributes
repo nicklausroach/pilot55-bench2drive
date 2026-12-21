@@ -1,0 +1,2 @@
+# Preserve file bytes so score verification also works on Windows.
+* -text
